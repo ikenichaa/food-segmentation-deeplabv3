@@ -1,0 +1,3 @@
+# Food identification with segmentation
+
+This is a semantic segmentation task, where each pixel of the image is labelling into classes. Many deep learning techniques can be used for semantic segmentation, such as U-Net, SegNet, DeepLab, and foundation models like the Segment Anything Model (SAM). From exploring research papers, I found that DeepLab has been updated up to version three, and there is further research on adding decoders to the DeepLabV3 architecture to enhance the model's performance even more. Motivated by the research, this report will be focusing solely on the DeepLabV3 model as a baseline and using DeepLabV3+ with fine-tuning to make further improvements.
